@@ -1,0 +1,20 @@
+{
+  "name": "x-926417-hello-world",
+  "version": "1.0.0",
+  "description": "Hello World servicenow docs example",
+  "license": "UNLICENSED",
+  "imports": {
+    "#now:*": "./@types/servicenow/fluent/*/index.js"
+  },
+  "scripts": {
+    "build": "now-sdk build",
+    "deploy": "now-sdk install",
+    "transform": "now-sdk transform",
+    "types": "now-sdk dependencies"
+  },
+  "devDependencies": {
+    "@servicenow/sdk": "4.7.1",
+    "@servicenow/glide": "27.0.5",
+    "typescript": "5.5.4"
+  }
+}

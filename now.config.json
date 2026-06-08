@@ -1,0 +1,6 @@
+{
+  "scope": "x_926417_hello_wor",
+  "scopeId": "355e9692939503101b1bf83bdd03d6bc",
+  "name": "Hello World",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
